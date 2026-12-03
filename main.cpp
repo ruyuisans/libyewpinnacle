@@ -58,10 +58,24 @@ void sort_small() {
     (void)values[0];
 }
 
+void is_prime() {
+    int n = 97;
+    bool prime = (n > 1);
+    for (int d = 2; d * d <= n; ++d) {
+        if (n % d == 0) { prime = false; break; }
+    }
+    (void)prime;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int sable_summit();
-extern "C" void hidden_ember();
-extern "C" void hidden_signal();
-extern "C" void swift_compass();
+extern "C" void cobalt_marble();
+extern "C" void hidden_grove();
 
 int main() {
     text_contains();
@@ -70,8 +84,9 @@ int main() {
     sum_evens();
     leading_zeros();
     sort_small();
-    hidden_ember();
-    hidden_signal();
-    swift_compass();
+    is_prime();
+    max_of_two();
+    cobalt_marble();
+    hidden_grove();
     return sable_summit();
 }
