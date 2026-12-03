@@ -37,18 +37,41 @@ void sum_evens() {
     (void)acc;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
 extern "C" int sable_summit();
-extern "C" void lucid_summit();
-extern "C" void brisk_kite();
-extern "C" void bright_crescent();
+extern "C" void hidden_ember();
+extern "C" void hidden_signal();
+extern "C" void swift_compass();
 
 int main() {
     text_contains();
     count_multiples();
     xor_checksum();
     sum_evens();
-    lucid_summit();
-    brisk_kite();
-    bright_crescent();
+    leading_zeros();
+    sort_small();
+    hidden_ember();
+    hidden_signal();
+    swift_compass();
     return sable_summit();
 }
